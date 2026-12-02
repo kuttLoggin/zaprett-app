@@ -6,7 +6,7 @@ object TProxyService {
     }
 
     external fun TProxyStartService(config: String, fd: Int): Boolean
-    external fun TProxyGetStats(): LongArray
     external fun TProxyStopService(): Boolean
     external fun TProxyIsRunning(): Boolean
+    external fun TProxyGetStats(): LongArray
 }

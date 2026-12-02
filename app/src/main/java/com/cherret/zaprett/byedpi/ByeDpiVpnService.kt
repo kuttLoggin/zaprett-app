@@ -330,7 +330,6 @@ class ByeDpiVpnService : VpnService() {
                     }
                 }
             }
-            .toMutableList()
-        return arrayOf("ciadpi", "--ip", ip, "--port", port) + parsedArgs
+        return arrayOf("ciadpi", "--ip", ip, "--port", port) + normalizeByeDpiAutoTriggers(parsedArgs)
     }
 }

@@ -21,8 +21,8 @@
 #-renamesourcefileattribute SourceFile
 
 -keep class com.cherret.zaprett.byedpi.TProxyService {
-    native long[] TProxyGetStats();
     native boolean TProxyStartService(java.lang.String, int);
     native boolean TProxyStopService();
     native boolean TProxyIsRunning();
+    native long[] TProxyGetStats();
 }
